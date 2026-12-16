@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include "my_shell_input.h"
-#include "my_shell_utils.h"
+#include "utils/prompt_utils.h"
 #include "my_shell_parser.h"
 #include "my_shell_executor.h"
 #include "my_shell_loop.h"

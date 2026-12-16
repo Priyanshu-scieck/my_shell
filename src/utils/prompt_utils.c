@@ -1,4 +1,4 @@
-#include "my_shell_utils.h"
+#include "utils/prompt_utils.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
