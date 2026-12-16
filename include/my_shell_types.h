@@ -3,16 +3,16 @@
 
 #include <stdbool.h>
 
-typedef struct {
+struct command{
 	char **args;
 	char *input_file;
 	char *output_file;
 	bool append;
-} Command;
+};
 
-typedef struct {
-	Command *cmds;
+struct pipeline {
+	struct command *cmds;
 	int count;
-} Pipeline;
+};
 
 #endif
